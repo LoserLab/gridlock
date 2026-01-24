@@ -1,94 +1,21 @@
-<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <!-- Background -->
-  <rect width="400" height="400" fill="#0F172A"/>
-  
-  <!-- Grid pattern representing layout analysis -->
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1174.41 318.24">
   <defs>
-    <linearGradient id="gridGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
-    </linearGradient>
-    
-    <!-- Glow effect -->
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <style>
+      .cls-1 {
+        fill: #ff3c00;
+      }
+    </style>
   </defs>
-  
-  <!-- Main grid icon - 12 column representation -->
-  <g transform="translate(80, 80)">
-    <!-- Outer frame -->
-    <rect x="0" y="0" width="240" height="240" 
-          fill="none" 
-          stroke="url(#gridGradient)" 
-          stroke-width="3"
-          filter="url(#glow)"/>
-    
-    <!-- Vertical grid lines (columns) -->
-    <line x1="20" y1="0" x2="20" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="40" y1="0" x2="40" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="60" y1="0" x2="60" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="80" y1="0" x2="80" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.8"/>
-    <line x1="100" y1="0" x2="100" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="120" y1="0" x2="120" y2="240" stroke="url(#gridGradient)" stroke-width="3" opacity="1"/>
-    <line x1="140" y1="0" x2="140" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="160" y1="0" x2="160" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.8"/>
-    <line x1="180" y1="0" x2="180" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="200" y1="0" x2="200" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    <line x1="220" y1="0" x2="220" y2="240" stroke="url(#gridGradient)" stroke-width="2" opacity="0.6"/>
-    
-    <!-- Horizontal grid lines (rows) -->
-    <line x1="0" y1="60" x2="240" y2="60" stroke="url(#gridGradient)" stroke-width="2" opacity="0.4"/>
-    <line x1="0" y1="120" x2="240" y2="120" stroke="url(#gridGradient)" stroke-width="3" opacity="0.6"/>
-    <line x1="0" y1="180" x2="240" y2="180" stroke="url(#gridGradient)" stroke-width="2" opacity="0.4"/>
-    
-    <!-- Lock icon overlaid on grid (representing "locked" grid system) -->
-    <g transform="translate(95, 95)">
-      <!-- Lock body -->
-      <rect x="10" y="25" width="30" height="25" 
-            rx="3" 
-            fill="url(#gridGradient)" 
-            filter="url(#glow)"/>
-      
-      <!-- Lock shackle -->
-      <path d="M 15 25 L 15 15 Q 15 5, 25 5 Q 35 5, 35 15 L 35 25" 
-            fill="none" 
-            stroke="url(#gridGradient)" 
-            stroke-width="3"
-            stroke-linecap="round"
-            filter="url(#glow)"/>
-      
-      <!-- Keyhole -->
-      <circle cx="25" cy="35" r="3" fill="#0F172A"/>
-      <rect x="23" y="35" width="4" height="8" fill="#0F172A"/>
-    </g>
-    
-    <!-- Measurement indicators (showing spacing analysis) -->
-    <g opacity="0.7">
-      <!-- Top margin indicator -->
-      <line x1="5" y1="-5" x2="235" y2="-5" stroke="#3B82F6" stroke-width="1" stroke-dasharray="2,2"/>
-      <line x1="5" y1="-5" x2="5" y2="-10" stroke="#3B82F6" stroke-width="1"/>
-      <line x1="235" y1="-5" x2="235" y2="-10" stroke="#3B82F6" stroke-width="1"/>
-      
-      <!-- Left margin indicator -->
-      <line x1="-5" y1="5" x2="-5" y2="235" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="2,2"/>
-      <line x1="-5" y1="5" x2="-10" y2="5" stroke="#8B5CF6" stroke-width="1"/>
-      <line x1="-5" y1="235" x2="-10" y2="235" stroke="#8B5CF6" stroke-width="1"/>
-    </g>
+  <rect class="cls-1" width="1174.41" height="318.24"/>
+  <g>
+    <path d="M198.64,127.4l.26-61.1h-105.82l-26.78,26.26v133.12l26.78,26.26h79.56l26-27.3v-92.04h-69.16v47.84h34.58v5.2h-39.78v-58.24h74.36Z"/>
+    <path d="M347.1,92.82l-26.52-26.52h-116.48v185.64h68.64v-37.18l34.58,37.18h39.78v-47.84l-21.32-23.92,21.32-23.92v-63.44ZM278.2,145.86h-5.46v-26.52h5.46v26.52Z"/>
+    <path d="M352.3,66.3v185.64h66.3V66.3h-66.3Z"/>
+    <path d="M530.13,66.3h-106.33v185.64h106.33l26.26-26.26V92.56l-26.26-26.26ZM492.69,198.9h-5.2v-79.56h5.2v79.56Z"/>
+    <path d="M627.89,190.32v-124.02h-66.29v185.64h111.79v-61.62h-45.5Z"/>
+    <path d="M784.67,66.3h-79.55l-26.52,26.26v133.12l26.26,26.26h80.33l26-26.52V92.82l-26.52-26.52ZM747.49,196.3h-5.2v-76.96h5.2v76.96Z"/>
+    <path d="M948.99,156.52v-63.96l-26.26-26.26h-79.3l-27.04,27.82v131.04l26.78,26.78h79.56l26.26-26.26v-63.96h-66.3v34.58h-5.2v-76.96h5.2v37.18h66.3Z"/>
+    <path d="M1108.11,66.3h-47.84l-37.18,42.38v-42.38h-68.9v185.64h68.64v-51.22l37.7,51.22h47.58v-47.84l-35.62-48.62,35.62-41.34v-47.84Z"/>
   </g>
-  
-  <!-- Text label -->
-  <text x="200" y="360" 
-        font-family="Arial, sans-serif" 
-        font-size="24" 
-        font-weight="bold" 
-        fill="url(#gridGradient)" 
-        text-anchor="middle"
-        filter="url(#glow)">
-    GRIDLOCK
-  </text>
 </svg>
